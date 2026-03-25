@@ -1,22 +1,22 @@
-// sw.js - Service Worker para  DeyanNails
+// sw.js - Service Worker para Marelis nails
 
-const CACHE_NAME = 'deyannails-v1';
+const CACHE_NAME = 'marelisnails-v1';
 const urlsToCache = [
-  '/deyannails/',
-  '/deyannails/index.html',
-  '/deyannails/admin.html',
-  '/deyannails/admin-login.html',
-  '/deyannails/setup-wizard.html',
-  '/deyannails/editar-negocio.html',
-  '/deyannails/manifest.json',
-  '/deyannails/icons/icon-72x72.png',
-  '/deyannails/icons/icon-96x96.png',
-  '/deyannails/icons/icon-128x128.png',
-  '/deyannails/icons/icon-144x144.png',
-  '/deyannails/icons/icon-152x152.png',
-  '/deyannails/icons/icon-192x192.png',
-  '/deyannails/icons/icon-384x384.png',
-  '/deyannails/icons/icon-512x512.png'
+  '/marelisnails/',
+  '/marelisnails/index.html',
+  '/marelisnails/admin.html',
+  '/marelisnails/admin-login.html',
+  '/marelisnails/setup-wizard.html',
+  '/marelisnails/editar-negocio.html',
+  '/marelisnails/manifest.json',
+  '/marelisnails/icons/icon-72x72.png',
+  '/marelisnails/icons/icon-96x96.png',
+  '/marelisnails/icons/icon-128x128.png',
+  '/marelisnails/icons/icon-144x144.png',
+  '/marelisnails/icons/icon-152x152.png',
+  '/marelisnails/icons/icon-192x192.png',
+  '/marelisnails/icons/icon-384x384.png',
+  '/marelisnails/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/deyannails/icons/icon-192x192.png');
+            return caches.match('/marelisnails/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para  DeyanNails');
+console.log('✅ Service Worker configurado para Marelis nails');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);

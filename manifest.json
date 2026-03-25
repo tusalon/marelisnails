@@ -1,20 +1,20 @@
 {
-  "name": " DeyanNails",
-  "short_name": " DeyanNails",
+  "name": "Marelis nails",
+  "short_name": "Marelis",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/deyannails/",
-  "scope": "/deyannails/",
+  "start_url": "/marelisnails/",
+  "scope": "/marelisnails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/deyannails/icons/icon-192x192.png",
+      "src": "/marelisnails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/deyannails/icons/icon-512x512.png",
+      "src": "/marelisnails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
